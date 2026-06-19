@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "615925638355",
+    "project_id": "upunto",
+    "storage_bucket": "upunto.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615925638355:android:e19948bb78ef9f6c04a026",
+        "android_client_info": {
+          "package_name": "com.sis104.upunto"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "615925638355-339peo808vev31g3h6i71nf1rd6toe07.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sis104.upunto",
+            "certificate_hash": "88ba07bc77644e424184ab7e2f8bf0507e4a6f0f"
+          }
+        },
+        {
+          "client_id": "615925638355-h503i8f84m2l0uj8bpso9bokfv627qrh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeGe2MNeLQCrPiemxBFtOUNcpurNsqAMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "615925638355-h503i8f84m2l0uj8bpso9bokfv627qrh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

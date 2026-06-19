@@ -1,0 +1,55 @@
+<!-- res/layout/activity_login.xml -->
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:id="@+id/main"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@android:color/white" android:orientation="vertical" android:padding="24dp"
+    tools:context=".LoginActivity">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="64dp" android:text="Iniciar Sesión"
+        android:textColor="@android:color/black" android:textSize="28sp" android:textStyle="bold" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Sistema de autenticación seguro."
+        android:textColor="@android:color/darker_gray" android:textSize="16sp" />
+
+    <com.google.android.material.textfield.TextInputLayout android:id="@+id/til_email"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="32dp" android:hint="Correo Universitario">
+
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_email"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textEmailAddress" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout android:id="@+id/til_password"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:hint="Contraseña" app:passwordToggleEnabled="true">
+
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_password"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textPassword" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.button.MaterialButton android:id="@+id/btn_login"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:backgroundTint="@color/blue_material"
+        android:paddingVertical="12dp" android:text="Ingresar al Sistema"
+        android:textAllCaps="false" android:textSize="18sp" app:cornerRadius="8dp" />
+
+    <com.google.android.material.button.MaterialButton android:id="@+id/btn_google_login"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="16dp"
+        android:paddingHorizontal="32dp" android:paddingVertical="12dp"
+        android:text="Ingresar con Google" android:textAllCaps="false"
+        android:textColor="@android:color/black" android:textSize="16sp" app:cornerRadius="8dp"
+        app:strokeColor="@android:color/darker_gray" />
+
+</LinearLayout>

@@ -1,0 +1,31 @@
+<!-- res/layout/activity_fotocopias_detail.xml -->
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:id="@+id/main"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@android:color/white" android:orientation="vertical"
+    tools:context=".FotocopiasDetailActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        app:navigationIcon="@drawable/ic_arrow_back" app:title="Detalle Fotocopiadora"
+        app:titleTextColor="@android:color/black" />
+
+    <TextView android:id="@+id/tv_shop_name" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp" android:text="Fotocopiadora El Inge"
+        android:textColor="@android:color/black" android:textSize="22sp" android:textStyle="bold" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="16dp" android:layout_marginTop="16dp"
+        android:text="Documentos Disponibles" android:textColor="@android:color/black"
+        android:textSize="18sp" android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_documents"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:layout_marginTop="8dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/item_documento" />
+
+</LinearLayout>

@@ -1,0 +1,83 @@
+<!-- res/layout/fragment_profile.xml -->
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="@android:color/white"
+    android:orientation="vertical" android:padding="16dp" tools:context=".ProfileFragment">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="16dp"
+        android:text="Mi Perfil" android:textColor="@android:color/black" android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Digital Student ID Card -->
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+        android:layout_height="220dp" android:layout_marginTop="24dp" app:cardCornerRadius="16dp"
+        app:cardElevation="4dp" app:contentPadding="24dp" app:strokeWidth="0dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+            android:background="@drawable/student_id_card_background"
+            android:orientation="vertical">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="UNIVERSIDAD DE SUCRE" android:textColor="@android:color/white"
+                android:textSize="14sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="Jhojan Erick Romero M."
+                android:textColor="@android:color/white" android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:text="Ing. en Ciencias de la Computación"
+                android:textColor="@android:color/white" android:textSize="16sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:text="CICO · 6to Semestre"
+                android:textColor="@android:color/white" android:textSize="16sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="CU: 111-527"
+                android:textColor="@android:color/white" android:textSize="18sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Mis Documentos action item -->
+    <LinearLayout android:id="@+id/ll_my_documents" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="32dp"
+        android:background="?attr/selectableItemBackground" android:clickable="true"
+        android:focusable="true" android:gravity="center_vertical" android:orientation="horizontal"
+        android:paddingVertical="12dp">
+
+        <ImageView android:layout_width="24dp" android:layout_height="24dp"
+            android:contentDescription="Documents Icon"
+            app:srcCompat="@android:drawable/ic_menu_upload"
+            app:tint="@android:color/darker_gray" />
+
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="16dp" android:layout_weight="1"
+            android:text="Mis Documentos" android:textColor="@android:color/black"
+            android:textSize="16sp" />
+
+        <ImageView android:layout_width="24dp" android:layout_height="24dp"
+            android:contentDescription="Arrow Icon" app:srcCompat="@android:drawable/ic_media_next"
+            app:tint="@android:color/darker_gray" />
+
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:layout_marginHorizontal="8dp" android:background="#E0E0E0" />
+
+    <!-- Cerrar Sesión button -->
+    <com.google.android.material.button.MaterialButton android:id="@+id/btn_logout"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="48dp"
+        android:paddingHorizontal="48dp" android:paddingVertical="12dp" android:text="Cerrar Sesión"
+        android:textAllCaps="false" android:textColor="#F44336" android:textSize="16sp"
+        app:cornerRadius="8dp" app:strokeColor="#F44336" />
+
+</LinearLayout>
